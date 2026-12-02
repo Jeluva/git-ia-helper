@@ -1,0 +1,10 @@
+{
+  "name": "git-ia-helper",
+  "version": "0.1.0",
+  "description": "CLI que usa la API de OpenAI para ayudar con git: mensajes de commit, changelog, revisión de diffs y descripción de PRs",
+  "type": "module",
+  "bin": { "gia": "src/cli.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
